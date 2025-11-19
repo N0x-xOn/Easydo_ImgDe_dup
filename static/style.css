@@ -1,0 +1,388 @@
+/* 全局样式 */
+:root {
+    --primary-blue: #4A90E2;
+    --light-blue: #E8F4F8;
+    --dark-blue: #2E5C8A;
+    --white: #FFFFFF;
+    --light-gray: #F5F7FA;
+    --border-radius: 12px;
+}
+
+body {
+    background-color: var(--light-gray);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* 导航栏 */
+.navbar {
+    border-radius: 0 0 var(--border-radius) var(--border-radius);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    color: var(--dark-blue) !important;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.02);
+}
+
+/* Logo品牌样式 */
+.brand-logo {
+    transition: transform 0.3s ease;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+}
+
+.navbar-brand:hover .brand-logo {
+    transform: rotate(5deg) scale(1.1);
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.brand-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--dark-blue);
+    letter-spacing: -0.5px;
+}
+
+.brand-tagline {
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: var(--primary-blue);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* 标签页 */
+.nav-tabs {
+    border-bottom: 2px solid var(--light-blue);
+}
+
+.nav-tabs .nav-link {
+    border: none;
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+    color: var(--dark-blue);
+    font-weight: 500;
+    padding: 12px 24px;
+    transition: all 0.3s ease;
+}
+
+.nav-tabs .nav-link:hover {
+    background-color: var(--light-blue);
+}
+
+.nav-tabs .nav-link.active {
+    background-color: var(--primary-blue);
+    color: var(--white) !important;
+}
+
+/* 卡片 */
+.card {
+    border-radius: var(--border-radius);
+    border: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.15);
+}
+
+/* 按钮 */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+}
+
+.btn-outline-primary {
+    color: var(--primary-blue);
+    border-color: var(--primary-blue);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+}
+
+/* 图片网格 */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    padding: 16px;
+}
+
+.image-card {
+    position: relative;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.image-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(74, 144, 226, 0.2);
+}
+
+.image-card.selected {
+    outline: 3px solid var(--primary-blue);
+    outline-offset: 2px;
+}
+
+.image-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.image-card-overlay {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    gap: 4px;
+}
+
+.image-card-checkbox {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    background: var(--white);
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.image-card-info {
+    padding: 12px;
+    background: var(--white);
+}
+
+.image-card-id {
+    font-size: 11px;
+    color: #666;
+    font-family: 'Courier New', monospace;
+    word-break: break-all;
+}
+
+/* 相似组样式 */
+.group-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.group-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--light-blue);
+}
+
+.group-title {
+    font-weight: 600;
+    color: var(--dark-blue);
+    margin: 0;
+}
+
+.group-badge {
+    background-color: var(--light-blue);
+    color: var(--dark-blue);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.group-images {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+}
+
+.group-image-card {
+    position: relative;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.group-image-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.2);
+}
+
+.group-image-card.selected {
+    outline: 3px solid var(--primary-blue);
+    outline-offset: 2px;
+}
+
+.group-image-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.representative-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* 上传区域 */
+.drop-zone {
+    border: 3px dashed var(--primary-blue);
+    border-radius: var(--border-radius);
+    padding: 60px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    background-color: var(--light-blue);
+}
+
+.drop-zone:hover,
+.drop-zone.drag-over {
+    background-color: #D0E8F2;
+    border-color: var(--dark-blue);
+}
+
+/* 上下文菜单 */
+.context-menu {
+    position: fixed;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    padding: 8px 0;
+    z-index: 9999;
+    min-width: 160px;
+}
+
+.context-menu-item {
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.context-menu-item:hover {
+    background-color: var(--light-blue);
+}
+
+.context-menu-item.text-danger:hover {
+    background-color: #ffe6e6;
+}
+
+/* 进度条 */
+.progress {
+    height: 24px;
+    border-radius: 12px;
+    background-color: var(--light-blue);
+}
+
+.progress-bar {
+    background-color: var(--primary-blue);
+    border-radius: 12px;
+}
+
+/* 徽章 */
+.badge {
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-weight: 600;
+}
+
+/* 模态框样式 */
+.modal-body {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.modal-body img {
+    max-width: 100%;
+    height: auto;
+}
+
+.modal-body table {
+    word-break: break-all;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+    .image-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 12px;
+    }
+    
+    .group-images {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    }
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--light-gray);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-blue);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--dark-blue);
+}
+
+/* 动画 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.image-card, .group-card {
+    animation: fadeIn 0.3s ease;
+}

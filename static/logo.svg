@@ -1,0 +1,20 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="#4A90E2" opacity="0.1"/>
+  
+  <!-- Main overlapping rectangles representing image deduplication -->
+  <rect x="80" y="80" width="280" height="280" rx="35" ry="35" fill="#2E5C8A" opacity="0.9"/>
+  <rect x="152" y="152" width="280" height="280" rx="35" ry="35" fill="#4A90E2" stroke="white" stroke-width="12"/>
+  
+  <!-- Check mark or equals sign in the center -->
+  <g transform="translate(256, 256)">
+    <!-- Equals sign representing deduplication/matching -->
+    <rect x="-60" y="-25" width="120" height="18" rx="9" fill="white"/>
+    <rect x="-60" y="7" width="120" height="18" rx="9" fill="white"/>
+  </g>
+  
+  <!-- Small dots pattern representing images -->
+  <circle cx="140" cy="140" r="8" fill="white" opacity="0.6"/>
+  <circle cx="170" cy="140" r="8" fill="white" opacity="0.6"/>
+  <circle cx="140" cy="170" r="8" fill="white" opacity="0.6"/>
+</svg>
